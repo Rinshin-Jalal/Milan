@@ -1,0 +1,22 @@
+{
+  "name": "youplus-backend",
+  "version": "1.0.0",
+  "description": "You+ Accountability App Backend - Cloudflare Workers",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "livekit-server-sdk": "^2.0.0",
+    "hono": "^3.11.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20231218.0",
+    "wrangler": "^3.22.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.1.0"
+  }
+}

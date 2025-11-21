@@ -1,0 +1,26 @@
+name = "youplus-backend"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[env.production]
+name = "youplus-backend-production"
+
+[env.staging]
+name = "youplus-backend-staging"
+
+# Environment variables (set via wrangler secret)
+# SUPABASE_URL
+# SUPABASE_SERVICE_ROLE_KEY
+# LIVEKIT_API_KEY
+# LIVEKIT_API_SECRET
+# LIVEKIT_WS_URL
+# OPENAI_API_KEY
+# CARTESIA_API_KEY
+# SUPERMEMORY_API_KEY
+# APNS_KEY_ID
+# APNS_TEAM_ID
+# APNS_PRIVATE_KEY
+
+# Cron triggers for scheduled calls
+[triggers]
+crons = ["0 8 * * *"]  # Run at 8 AM daily
